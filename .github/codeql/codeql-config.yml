@@ -1,0 +1,3 @@
+name: keel-settings-acceptance CodeQL config
+queries:
+  - uses: security-extended
